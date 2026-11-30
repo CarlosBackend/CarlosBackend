@@ -1,11 +1,6 @@
 <br clear="both">
-
 <h2 data-importer="text" align="left">Olá pessoal - Tudo bem?</h2>
-
-###
-
 <br clear="both">
-
 <h3 data-importer="text" align="left">Me chamo Carlos Henrique - DevOps</h3>
 
 ###
