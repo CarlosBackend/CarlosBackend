@@ -10,7 +10,7 @@
 
 ###
 
-<div data-importer="image" align="center">
+<div data-importer="image" align="right">
   <img data-importer="image" height="200" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmtjeHFsbmF6Zmp4YWNtN2xjeXlyMXZ3emNyd2RsYnkyb2VydGV6aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MD0svLSDeudszrNrp0/giphy.gif"/>
 </div>
 
